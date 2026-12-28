@@ -1,0 +1,13 @@
+:root { --navy:#0b1f3a; --gold:#c9a227; --gray:#f2f3f5; --white:#fff; }
+body { background: var(--gray); color: var(--navy); font-family: "Segoe UI", system-ui, sans-serif; }
+.brand-bar { background: var(--navy); color: var(--white); border-bottom: 4px solid var(--gold); }
+.panel { background: var(--white); border-radius: .5rem; border: 1px solid #dde0e6; }
+.btn-gold { background: var(--gold); border-color: var(--gold); color: var(--navy); font-weight: 600; }
+.btn-gold:hover, .btn-gold:focus { background: #b38f1d; color: var(--navy); }
+.sidebar { background: var(--navy) !important; color: #fff; }
+.side-link { display:block; color:#fff; text-decoration:none; padding:.6rem .8rem; border-left:3px solid transparent; }
+.side-link:hover, .side-link.active { color:var(--gold); border-left-color:var(--gold); background:rgba(255,255,255,.07); }
+@media (min-width:992px) { .sidebar { position:fixed; top:0; bottom:0; width:240px; } .content { margin-left:240px; } }
+.stat { border-top:4px solid var(--gold); } .stat strong { display:block; font-size:1.6rem; }
+thead th { background:var(--navy) !important; color:#fff !important; white-space:nowrap; }
+@media print { .sidebar, .brand-bar, .no-print { display:none !important; } .content { margin:0; } body { background:#fff; } thead th { background:#fff !important; color:#000 !important; } }
